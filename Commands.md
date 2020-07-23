@@ -1,6 +1,3 @@
-ce-dev
-======
-
 # Commands
 <!-- commands -->
 * [`ce-dev autocomplete [SHELL]`](#ce-dev-autocomplete-shell)

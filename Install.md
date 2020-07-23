@@ -4,7 +4,7 @@ Hardware requirements: while the stack in itself is not necessarily heavy, you w
 We also assume common utilities are present:
 - git
 - curl
-- untar
+- gunzip
 
 ## Linux
 ### Requirements
@@ -30,8 +30,32 @@ The local CA is already installed in the Firefox and/or Chrome/Chromium trust st
 ```
 Make sure to restart your browsers after installing.
 
+#### inotify watcher limit
+To leverage the [Unison](https://github.com/bcpierce00/unison) file mounting (see [Mounts](unison) as to why you'd want to use that on Linux at all in the first place), we need to change the default limits for `inotify` watchers.
+On most systems, you can check what the current value is with:
+
+```
+cat /proc/sys/fs/inotify/max_user_watches
+```
+and/or 
+```
+sudo sysctl fs.inotify.max_user_watches
+```
+The default value is often `8192`, which is far too low. You must change this to a more suitable number, usually `65536`. The location of the `inotify` config is different on different systems, so you'll need to re-search it for your distribution.
+
+The most common method you'll find by Googling usually is along the lines of:
+```
+echo fs.inotify.max_user_watches=65536 | sudo tee -a /etc/sysctl.conf
+sudo sysctl -p # Or better yet, reboot.
+```
+Nowadays, though, this is slowly being deprecated, and should instead be set through sysctl directly:
+```
+sysctl -n -w fs.inotify.max_user_watches=65536
+sudo sysctl -p # Or better yet, reboot.
+```
+
 ### Install
-Use this one-liner:
+To install ce-dev itself, use this one-liner:
 ```
 curl -sL https://raw.githubusercontent.com/codeenigma/ce-dev/1.x/install/linux.sh | /bin/sh
 ```
@@ -55,7 +79,7 @@ The local CA is already installed in the Firefox and/or Chrome/Chromium trust st
 Make sure to restart your browsers after installing.
 
 ### Install
-Use this one-liner:
+To install ce-dev itself, use this one-liner:
 ```
 curl -sL https://raw.githubusercontent.com/codeenigma/ce-dev/1.x/install/mac.sh | /bin/sh
 ```

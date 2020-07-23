@@ -1,2 +1,4 @@
-*
-- [Install](install)
+*** ***
+- [Install](/install)
+- [Commands](/commands)
+- [Troubleshooting](/troubleshooting)

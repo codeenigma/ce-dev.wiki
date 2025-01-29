@@ -1,3 +1,5 @@
+**Are you migrating from 1.x to 2.x**?, please check this page before continuing with the installation.
+
 Hardware requirements: while the stack in itself is not necessarily heavy, you will need sufficient resources to run all your projects and diskspace to store them. You'll need at least 8GB of RAM (16GB reccomended) and modern host (SSD, new processor) to run comfortably.
 We also assume common utilities are present:
 - git
@@ -55,9 +57,9 @@ sudo sysctl -p # Or better yet, reboot.
 ### Install
 To install ce-dev itself, use this one-liner:
 ```
-curl -sL https://raw.githubusercontent.com/codeenigma/ce-dev/1.x/install/linux.sh | /bin/sh
+curl -sL https://raw.githubusercontent.com/codeenigma/ce-dev/2.x/install.sh | /bin/sh -- --platform "linux"
 ```
-*note for the "I don't trust your install script" crowd out there... 1. Just follow the link to see what this script does. 2. If you don't trust the install script, why would you trust the rest of the program in the first place?*
+
 
 ## Mac
 ### Requirements
@@ -79,6 +81,5 @@ Make sure to restart your browsers after installing.
 ### Install
 To install ce-dev itself, use this one-liner:
 ```
-curl -sL https://raw.githubusercontent.com/codeenigma/ce-dev/1.x/install/mac.sh | /bin/sh
+curl -sL https://raw.githubusercontent.com/codeenigma/ce-dev/2.x/install.sh | /bin/sh -- --platform "darwin"
 ```
-*note for the “I don’t trust your install script” crowd out there… 1. Just follow the link to see what this script does. 2. If you don’t trust the install script, why would you trust the rest of the program in the first place?*

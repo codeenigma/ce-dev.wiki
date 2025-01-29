@@ -1,5 +1,3 @@
-# Install
-
 Hardware requirements: while the stack in itself is not necessarily heavy, you will need sufficient resources to run all your projects and diskspace to store them. You'll need at least 8GB of RAM (16GB reccomended) and modern host (SSD, new processor) to run comfortably.
 We also assume common utilities are present:
 - git

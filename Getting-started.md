@@ -1,6 +1,6 @@
 Note: this documentation always refers to docker and docker compose, never to sudo docker and sudo docker compose, for readability. Adapt the commands accordingly for your setup. We also use indifferently “host”, “host machine”, “laptop” or “workstation” to refer to the machine you’re using ce-dev on; and “guest”, “container” or “service” to refer to running containers. It will still work the same whether you actually use a laptop or not
 
-#Quickstart
+# Quickstart
 
 Lets create a new Drupal 11 project. In a terminal cd to some convenient location, eg ~/Code or ~/Projects, and type:
 
@@ -12,12 +12,12 @@ Pick “drupal11” as the project type.
 
 This will generate a new “hello” directory, intialized as local git repo, with the following structure:
 
-`
+```
 .
-ce-dev
-  ansible
-    deploy.yml
-    provision.yml
-  ce-dev.compose.prebuilt.yml
-  ce-dev.compose.yml
-`
+└── ce-dev
+    ├── ansible
+    │   ├── deploy.yml
+    │   └── provision.yml
+    ├── ce-dev.compose.prebuilt.yml
+    └── ce-dev.compose.yml
+```

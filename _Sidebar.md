@@ -1,4 +1,7 @@
 - [Home](home)
 - [Installation](installation)
+  - [Requirements](installation#requirements)
+  - [Linux](installation#linux)
+  - [Mac](installation#mac)
 - [Commands](commands)
 - [Troubleshooting](troubleshooting)

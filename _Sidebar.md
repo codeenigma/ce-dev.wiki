@@ -3,5 +3,6 @@
   - [Requirements](installation#requirements)
   - [Linux](installation#linux)
   - [Mac](installation#mac)
+- [Getting started](Getting-started)
 - [Commands](commands)
 - [Troubleshooting](troubleshooting)

@@ -1,5 +1,4 @@
-&nbsp;
 - [Home](home)
-  - [Install](/install)
-  - [Commands](/commands)
-  - [Troubleshooting](/troubleshooting)
+- [Installation](/install)
+- [Commands](/commands)
+- [Troubleshooting](/troubleshooting)

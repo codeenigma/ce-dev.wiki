@@ -59,7 +59,7 @@ To install ce-dev itself, use this one-liner:
 ```
 curl -sL https://raw.githubusercontent.com/codeenigma/ce-dev/2.x/install.sh | /bin/sh -- --platform "linux"
 ```
-
+It will install the latest 2.x version
 
 ## Mac
 ### Requirements
@@ -83,3 +83,5 @@ To install ce-dev itself, use this one-liner:
 ```
 curl -sL https://raw.githubusercontent.com/codeenigma/ce-dev/2.x/install.sh | /bin/sh -- --platform "darwin"
 ```
+
+It will install the latest 2.x version

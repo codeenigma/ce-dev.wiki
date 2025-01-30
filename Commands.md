@@ -73,6 +73,7 @@ FLAGS
 
 EXAMPLES
   $ ce-dev init --template example.compose.yml
+```
 
 ## Provision
 

@@ -98,5 +98,28 @@ ce-dev drush uli
 
 Will run drush uli inside the 'web' container and display the link
 
+Once you finish your work, you can stop the container executing:
+
+```
+ce-dev stop
+```
+
+It will stop all the containers related to the project.
+
+
+
+The commands:
+
+* ce-dev initial
+* ce-dev provision
+* ce-dev deploy
+
+These are only executed during the initial installation or when updating the project infrastructure (e.g., changing the PHP version). Once your project is set up, you only need to use:
+
+* ce-dev start (to run your containers)
+* ce-dev stop (to stop the containers)
+ 
+
+
 
 

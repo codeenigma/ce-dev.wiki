@@ -43,7 +43,7 @@ ce-dev start
 What happened is:
 * we called docker compose up
 * ensured file permissions, ownership and uid/gid match between your user on the host and the ‘ce-dev’ user within the container
-* started Unison file synchronisation
+* started Unison file synchronisation. This action may take some minutes the first it is executed.
 * updated the /etc/hosts file on your laptop You should now have two new running containers (check with docker ps), hello-db and hello-web. 
   If you cat /etc/hosts you should also see matching entries for those.
 

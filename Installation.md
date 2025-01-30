@@ -1,4 +1,4 @@
-**Are you migrating from 1.x to 2.x**?, please check this page before continuing with the installation.
+**Are you migrating from 1.x to 2.x**?, please check this [page](https://github.com/codeenigma/ce-dev/wiki/Migrate-from-version-1.x-to-2.x) before continuing with the installation.
 
 Hardware requirements: while the stack in itself is not necessarily heavy, you will need sufficient resources to run all your projects and diskspace to store them. You'll need at least 8GB of RAM (16GB reccomended) and modern host (SSD, new processor) to run comfortably.
 We also assume common utilities are present:

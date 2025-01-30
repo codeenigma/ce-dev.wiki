@@ -17,12 +17,13 @@ it will destroy any {project}-x container (e.g: hello-web, hello-db)
 
 ## Update provision.yml and deploy.yml files
 
-ce-dev 2.x uses ce-provision 2.x.
+ce-dev 2.x uses ce-provision 2.x and ce-deploy 1.x under the hood.
+
 ce-provision 2.x introduces some significant changes, so we need to apply these changes in the 'ce-dev/ansible/provision.yml' file
 
 ### Update 'tasks' section in the provision.yml file
 
-ce-provision 2.x categorize now the roles (e.g: debian/*, contrib/*). We need to update the 'tasks' section in the 'ce-dev/ansible/provision.yml' to reflect the new structure:
+ce-provision 2.x categorizes now the roles (e.g, debian/*, contrib/*). We need to update the 'tasks' section in the 'ce-dev/ansible/provision.yml' to reflect the new structure:
 ```
     - import_role:
         name: _init
@@ -40,12 +41,13 @@ ce-provision 2.x categorize now the roles (e.g: debian/*, contrib/*). We need to
         name: debian/nodejs
     - import_role:
         name: _exit
+```
 
 if you are using some extra role in your project, please check the new [roles structure](https://github.com/codeenigma/ce-provision/tree/2.x/roles) and include it accordingly
 
 ### New vars in the provision.yml file
 
-We need to include new vars, inside the 'vars:' area. These new vars can be added after _env_type for clarity
+We need to include new variables inside the 'vars:' section. These new variables can be added after _env_type for clarity.
 
 ```
     _ce_provision_username: ce-dev

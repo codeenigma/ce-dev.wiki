@@ -13,6 +13,8 @@ ce-dev stop (to stop running containers)
 ce-dev destroy
 ```
 
+it will destroy any {project}-x container (e.g: hello-web, hello-db)
+
 ## Update provision.yml and deploy.yml files
 
 ce-dev 2.x uses ce-provision 2.x.

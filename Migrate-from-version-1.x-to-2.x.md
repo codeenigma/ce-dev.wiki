@@ -43,7 +43,7 @@ ce-provision 2.x categorizes now the roles (e.g, debian/*, contrib/*). We need t
         name: _exit
 ```
 
-if you are using some extra role in your project, please check the new [roles structure](https://github.com/codeenigma/ce-provision/tree/2.x/roles) and include it accordingly
+if you are using any extra roles in your project, please check the new [roles structure](https://github.com/codeenigma/ce-provision/tree/2.x/roles) and include them accordingly
 
 ### New vars in the provision.yml file
 

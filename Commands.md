@@ -10,7 +10,10 @@ To see all the commands from the terminal window.
 
 Open preset URL(s) in a browser
 
-`ce-dev browse'
+```
+ce-dev browse
+```
+
 
 ## Create
 

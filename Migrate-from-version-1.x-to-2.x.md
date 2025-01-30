@@ -21,7 +21,7 @@ ce-dev 2.x uses ce-provision 2.x and ce-deploy 1.x under the hood.
 
 ce-provision 2.x introduces some significant changes, so we need to apply these changes in the 'ce-dev/ansible/provision.yml' file
 
-#### Update 'tasks' section in the provision.yml file
+### Update 'tasks' section in the provision.yml file
 
 ce-provision 2.x categorizes now the roles (e.g, debian/*, contrib/*). We need to update the 'tasks' section in the 'ce-dev/ansible/provision.yml' to reflect the new structure:
 ```
@@ -45,7 +45,7 @@ ce-provision 2.x categorizes now the roles (e.g, debian/*, contrib/*). We need t
 
 if you are using any extra roles in your project, please check the new [roles structure](https://github.com/codeenigma/ce-provision/tree/2.x/roles) and include them accordingly
 
-#### New vars in the provision.yml file
+### New vars in the provision.yml file
 
 We need to include new variables inside the 'vars:' section. These new variables can be added after _env_type for clarity.
 
@@ -57,7 +57,7 @@ We need to include new variables inside the 'vars:' section. These new variables
     _ce_ansible_timer_name: upgrade_ce_provision_ansible
 ```
 
-#### Vars are now a dictionary, not a list of items, in provision.yml and deploy.yml
+### Vars are now a dictionary, not a list of items, in provision.yml and deploy.yml
 
 Now the 'vars' section is a dictionary instead of list of vars. it means:
 
@@ -81,7 +81,7 @@ becomes
 
 For a full reference of these changes, you can check the current templates for the [provision.yml](https://github.com/codeenigma/ce-dev/blob/2.x/templates/drupal11/ce-dev/ansible/provision.yml.j2) and [deploy.yml](https://github.com/codeenigma/ce-dev/blob/2.x/templates/drupal11/ce-dev/ansible/deploy.yml.j2)
 
-#### Update docker images used
+### Update docker images used
 
 ce-dev 2.x does not use the images 'drupalx-web' and drupalx-db' images anymore.
 

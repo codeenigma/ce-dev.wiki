@@ -46,7 +46,7 @@ ce-provision 2.x categorizes now the roles (e.g, debian/*, contrib/*). We need t
 
 if you are using any extra roles in your project, please check the new [roles structure](https://github.com/codeenigma/ce-provision/tree/2.x/roles) and include them accordingly
 
-### New vars in the provision.yml file
+### Add new variables in the provision.yml file
 
 We need to include new variables inside the 'vars:' section. These new variables can be added after _env_type for clarity.
 
@@ -58,9 +58,9 @@ We need to include new variables inside the 'vars:' section. These new variables
     _ce_ansible_timer_name: upgrade_ce_provision_ansible
 ```
 
-### Vars are now a dictionary, not a list of items, in provision.yml and deploy.yml
+### Vars are now a dictionary, not a list of variables, in provision.yml and deploy.yml
 
-Now the 'vars' section is a dictionary instead of list of vars. it means:
+Now the 'vars' section is a dictionary instead of list of variables. it means:
 
 This
 

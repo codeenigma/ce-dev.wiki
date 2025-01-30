@@ -1,4 +1,5 @@
-If you are using ce-dev 1.x and you want to migrate to 2.x, there are some previous steps before installing 2.x
+If you are using ce-dev 1.x and you want to migrate to 2.x, there are some previous steps before installing 2.x.
+Once you complete the following steps, you can continue with the installation process for [Linux](https://github.com/codeenigma/ce-dev/wiki/installation#install) or [Mac](https://github.com/codeenigma/ce-dev/wiki/installation#install-1), as if your project were newly created.
 
 ## Destroy current containers
 

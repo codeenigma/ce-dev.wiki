@@ -21,7 +21,7 @@ By default, ce-dev will assume you went the "safe" way and use `sudo docker` or 
 Follow the installation instruction for your distro from https://docs.docker.com/compose/install/.
 
 #### mkcert
-Follow the instructions frow https://github.com/FiloSottile/mkcert#linux and make sure to have nss/certutil installed. On a successful install, running `mkcert install` should output something along the lines of:
+Follow the instructions frow https://github.com/FiloSottile/mkcert#linux and make sure to have nss/certutil installed. On a successful install, running `mkcert -install` should output something along the lines of:
 
 ```
 Using the local CA at "/home/XXX/.local/share/mkcert" ✨

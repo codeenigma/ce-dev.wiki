@@ -57,7 +57,7 @@ sudo sysctl -p # Or better yet, reboot.
 ### Install
 To install ce-dev itself, use this one-liner:
 ```
-curl -sL https://raw.githubusercontent.com/codeenigma/ce-dev/2.x/install.sh | /bin/sh -- --platform "linux"
+curl -sL https://raw.githubusercontent.com/codeenigma/ce-dev/2.x/install.sh | /bin/sh -s -- --platform "linux"
 ```
 It will install the latest 2.x version
 
@@ -81,7 +81,7 @@ Make sure to restart your browsers after installing.
 ### Install
 To install ce-dev itself, use this one-liner:
 ```
-curl -sL https://raw.githubusercontent.com/codeenigma/ce-dev/2.x/install.sh | /bin/sh -- --platform "darwin"
+curl -sL https://raw.githubusercontent.com/codeenigma/ce-dev/2.x/install.sh | /bin/sh -s -- --platform "darwin"
 ```
 
 It will install the latest 2.x version

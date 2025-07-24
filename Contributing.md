@@ -8,20 +8,11 @@ Thank you!
 
 If you'd like to contribute code to ce-dev, here are the steps that will enable you to check out the code and work on it.
 
-The steps are as follows:
-
-- fork the ce-dev repository
-- checkout your fork
-- add the codeenigma/ce-dev repository as the upstream remote
-- branch off of the default branch
-- make your changes
-- commit
-
 ### Fork the ce-dev repository
 
 Visit https://github.com/codeenigma/ce-dev/fork to fork the repository to your GitHub account.
 
-### Checkout our your fork
+### Checkout your fork
 
 Change to the directory where you do your development work, run the following on the command line, replacing your-github-username appropriately:
 
@@ -75,7 +66,7 @@ You will also need to make the `bin/run.js` file executable with:
 chmod u+x bin/run.js
 ```
 
-Then you should now be able to run:
+Then you should be able to run:
 
 ```
 /path/where/you/develop/ce-dev/bin/run.js
@@ -85,7 +76,7 @@ This will list all the available ce-dev commands.
 
 ### Commit your changes, open a pull request
 
-Commit your changes and then push the branch to your repository with:
+Commit your changes and push your branch to your repository with:
 
 ```
 git push origin your-branch

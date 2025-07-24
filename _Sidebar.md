@@ -5,4 +5,5 @@
   - [Mac](installation#mac)
 - [Getting started](Getting-started)
 - [Migrating from ce-dev 1.x to 2.x](Migrate-from-version-1.x-to-2.x)
+- [Contributing to ce-dev](contributing)
 - [Troubleshooting](troubleshooting)

@@ -83,3 +83,33 @@ git push origin your-branch
 ```
 
 Lastly, browse to https://github.com/codeenigma/ce-dev/compare to open a pull request.
+
+### Notes for the 1.x branch
+
+If you're using ce-dev 1.x, the steps to compile the code are slightly different than on the 2.x branch. Also, if you're switching from the 2.x branch to work on the 1.x branch, it is advisable to remove the node_modules directory.
+
+If you don't have the 1.x branch, then run the following:
+
+```
+git checkout -b 1.x upstream/1.x
+```
+
+Remove the node_modules directory and install the dependencies:
+
+```
+rm -rf node_modules
+npm install
+```
+
+Finally, compile:
+
+```
+npm run prepack
+```
+
+You should now be able to make the run file executable and run ce-dev with the following:
+
+```
+chmod u+x bin/run
+/path/where/you/develop/ce-dev/bin/run
+```
